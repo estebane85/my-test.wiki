@@ -1,1 +1,1 @@
-[[First Page]]|First Page]]
+[[First Page]]|FirstPage]]
